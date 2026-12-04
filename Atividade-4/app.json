@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Lista de tarefas",
+    "slug": "atividade04-tarefas",
+    "version": "1.0.0",
+    "platforms": ["android", "ios"],
+    "android": {
+      "softwareKeyboardLayoutMode": "resize"
+    }
+  }
+}
