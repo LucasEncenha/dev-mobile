@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Entre Páginas",
+    "slug": "entre-paginas",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "orientation": "portrait"
+  }
+}
